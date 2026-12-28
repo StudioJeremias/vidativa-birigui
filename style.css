@@ -69,3 +69,4 @@ h1,h2{font-weight:800;line-height:1;letter-spacing:-.025em}h2{font-size:clamp(42
 @media(max-width:900px){.oq__cab{grid-template-columns:1fr}.oq__g{grid-template-columns:1fr 1fr}.oq__i:nth-child(2){border-right:0}.oq__i:nth-child(3){padding-left:0}.oq__i:nth-child(n+3){border-top:1px solid #ffffff40}}
 @media(max-width:560px){.oq__g{grid-template-columns:1fr}.oq__i,.oq__i+.oq__i{padding:22px 0 18px;border-right:0}.oq__i+.oq__i{border-top:1px solid #ffffff40}}
 @media(prefers-reduced-motion:reduce){.js .oq__i{opacity:1!important;transform:none!important}}
+.pal span{padding-top:.24em;margin-top:-.24em}
