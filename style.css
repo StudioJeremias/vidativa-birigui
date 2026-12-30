@@ -70,3 +70,9 @@ h1,h2{font-weight:800;line-height:1;letter-spacing:-.025em}h2{font-size:clamp(42
 @media(max-width:560px){.oq__g{grid-template-columns:1fr}.oq__i,.oq__i+.oq__i{padding:22px 0 18px;border-right:0}.oq__i+.oq__i{border-top:1px solid #ffffff40}}
 @media(prefers-reduced-motion:reduce){.js .oq__i{opacity:1!important;transform:none!important}}
 .pal span{padding-top:.24em;margin-top:-.24em}
+/*fdo*/
+.topo{position:relative;z-index:0}.fdo{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;-webkit-mask:radial-gradient(ellipse 42.3% 48.7% at 50% 53%,transparent 82%,#000 118%);mask:radial-gradient(ellipse 42.3% 48.7% at 50% 53%,transparent 82%,#000 118%)}
+.fdo i{position:absolute;display:block;width:clamp(420px,43vw,860px);aspect-ratio:1;margin:0;background:center/100% 100% no-repeat}.fdo .fdo__e{left:0;bottom:0;background-image:url(img/fundo-e.svg)}.fdo .fdo__d{right:0;top:0;background-image:url(img/fundo-d.svg)}
+@media (max-width:700px){.fdo{-webkit-mask:linear-gradient(#000 22.9%,transparent 33.9%,transparent 73.1%,#000 80.1%);mask:linear-gradient(#000 22.9%,transparent 33.9%,transparent 73.1%,#000 80.1%)}.fdo i{width:78vw}}
+@media (prefers-reduced-motion:no-preference){.fdo__e{animation:fdoE 1.4s cubic-bezier(.2,.8,.2,1) .9s backwards}.fdo__d{animation:fdoD 1.4s cubic-bezier(.2,.8,.2,1) .9s backwards}@keyframes fdoE{from{opacity:0;translate:-60px 40px}}@keyframes fdoD{from{opacity:0;translate:60px -40px}}}
+/*fim fdo*/
